@@ -40,4 +40,4 @@ smart-paternoster/
 3. Leave **Build Command** empty and set **Publish Directory** to `.`.
 
 ## Team
-Nikhil, Paran, Kishore, Kausthub, Prabhanjan, Lekhan
+Nikhil Srinivas, Paran Mahesh, Kishor P, Kausthub, Prabhanjan S V, Lekhan
